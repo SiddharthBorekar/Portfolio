@@ -41,11 +41,11 @@ const SocialMediaComponentGIT = () => {
     {
       id: 4,
       name: "Email (Placeholder)",
-      handle: "your.email@example.com",
+      handle: "siddhantboorekar11@gmail.com",
       icon: <FaEnvelope className="text-3xl sm:text-4xl" />,
       bgColor: "#ff6b9d",
       tapeColor: "#a8e6cf",
-      url: "mailto:your.email@example.com",
+      url: "mailto:siddhantborekar11@gmail.com",
       rotation: 3,
     },
   ];
